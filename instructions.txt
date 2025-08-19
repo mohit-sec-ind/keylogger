@@ -1,0 +1,7 @@
+To run this python script:
+
+Step 1. Save the python script as "keylogger.py"
+
+Step 2. Download dependencies "sudo apt install python3-pynput"
+
+Step 3. Run using "python3 keylogger.py"
